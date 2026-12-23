@@ -1,0 +1,7 @@
+__pycache__/
+*.mp4
+.parts/
+check.jpg
+still.jpg
+strokes.png
+.env*
