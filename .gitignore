@@ -5,3 +5,4 @@ check.jpg
 still.jpg
 strokes.png
 .env*
+!docs/strokes.png
